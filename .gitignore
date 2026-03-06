@@ -1,0 +1,41 @@
+# Build outputs
+build/
+out/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiler and linker artifacts
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.exe
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Editor settings
+.idea/
+.DS_Store
+Thumbs.db
